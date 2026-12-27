@@ -1,0 +1,38 @@
+*{
+    
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.box1{
+    margin-top: 45%;
+    border: 3px solid black;
+    border-radius: 9%;
+    box-shadow: 10px 9px ;
+background-color: lightgreen;
+    height: 250px;
+    width: 300px;
+}
+img{
+    border-radius: 100%;
+    margin-top: 10%;
+    margin-left: 40%;
+    height: 20%;
+    width: 50px;
+}
+.mid{
+    text-align: center;
+}
+
+button{
+    color: white;
+    background-color: darkgreen;
+    margin-left: 40%;
+    padding-left: 3%;
+    padding-right: 5%;
+    
+}

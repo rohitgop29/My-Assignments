@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+.box{
+    
+    height: 300px;
+    margin-left: 35%;
+    margin-top: 15%;
+    margin-bottom: 5%;
+}
+.box1{
+    border: 2px solid black;
+    height: 325px;
+    width: 300px;
+    border-radius: 5%;
+    box-shadow: 10px 9px rgb(190, 107, 190);
+}
+.box2{
+    text-align: center;
+    border: 2px solid rgb(7, 1, 15);
+    padding: 5%;
+    border-radius: 5px;
+    margin: 2%;
+    color: white;
+    background-color: rgb(176, 77, 222);
+    ;
+}
+
+.my{
+    margin-left: 30%;
+    
+}
+h1{
+    margin-top: 25px;
+}
+
+button{
+    margin-top: 10%;
+    margin-left: 28%;
+    padding-left: 17%;
+    padding-right: 17%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    color: white;
+    background-color: rgb(176, 77, 222);
+    border-radius: 5px;
+    
+}

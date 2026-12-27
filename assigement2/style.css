@@ -1,0 +1,49 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: lightblue;
+}
+
+.box2{
+     
+     border: 3px solid rgb(211, 10, 10);
+    border-radius: 20px;
+    height: 450px;
+    width: 310px;
+    box-shadow: 10px 10px rgb(221, 8, 8);
+}
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+    height:250px;
+    width: 260px;
+    margin-top: 4%;
+    margin-left: 7%;
+
+}
+.pa{
+    margin-top: 3%;
+    margin-left: 5%;
+}
+p{
+    color: red;
+}
+button{
+    border-radius: 7%;
+    margin-top: 3%;
+    margin-left: 7%;
+    background-color: rgb(255, 0, 0);
+    padding: 2%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}

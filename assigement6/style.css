@@ -1,0 +1,48 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.box1{
+    margin-top: 25px;
+    margin-left: 45px;
+    border: 1px solid black;
+    height: 299px;
+    width: 400px;
+    /* text-align: center; */
+    padding-left: 3px;
+    
+}
+
+.box2{
+    margin-top: 50px;
+    margin-left: 65px;
+    height: 150px;
+    width: 200px;
+   border-radius: 7%;
+   padding: 2%;
+
+    border: 2px solid rgb(206, 140, 49);
+    box-shadow: 9px 9px rgb(216, 142, 5);
+
+}
+hr{
+    margin-top: 25px;
+    margin-left: 15px;
+    margin-right: 15px;
+    color: rgb(255, 102, 0);
+}
+
+.style{
+    padding-left: 7%;
+}
+h1{
+    text-align: center;
+    background-color: rgb(253, 201, 106);
+
+}
+#small{
+    color: rgb(206, 140, 49);
+}
+b{
+    color: rgb(206, 140, 49);
+}
